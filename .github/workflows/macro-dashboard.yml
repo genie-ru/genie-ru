@@ -1,0 +1,63 @@
+name: Update Live Macro & Seasonal SVGs
+
+on:
+  schedule:
+    # Run daily at 01:00 UTC (10:00 JST)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Seasonal / Holiday header theme (auto = JST date)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - spring
+          - summer
+          - autumn
+          - winter
+          - christmas
+          - newyear
+          - halloween
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_macro_svgs.py"
+      - "scripts/generate_seasonal_svgs.py"
+      - ".github/workflows/macro-dashboard.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-svgs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate seasonal header & footer SVGs
+        run: python3 scripts/generate_seasonal_svgs.py --season "${{ inputs.season || 'auto' }}"
+
+      - name: Fetch live FRED data and generate macro SVGs
+        run: python3 scripts/generate_macro_svgs.py
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/header-dark.svg assets/header-light.svg assets/footer-dark.svg assets/footer-light.svg assets/ticker-dark.svg assets/ticker-light.svg assets/econ-model-dark.svg assets/econ-model-light.svg
+          if git diff --cached --quiet; then
+            echo "No changes in generated SVGs."
+          else
+            git commit -m "chore: update live FRED macro & seasonal SVGs"
+            git push
+          fi

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="48" height="48" role="img" aria-label="Sakura Editor">
+  <defs>
+    <linearGradient id="sakura-petal-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd1e6" />
+      <stop offset="55%" stop-color="#ff85b8" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <radialGradient id="sakura-core-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </radialGradient>
+  </defs>
+  <!-- Matches skillicons.dev dark rounded square -->
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <!-- Subtle editor text lines behind blossom -->
+  <rect x="44" y="54" width="70" height="10" rx="5" fill="#475569" opacity="0.45" />
+  <rect x="44" y="76" width="46" height="10" rx="5" fill="#475569" opacity="0.35" />
+  <rect x="144" y="190" width="68" height="10" rx="5" fill="#475569" opacity="0.35" />
+
+  <!-- 5-petal sakura blossom with authentic sakura petal notch -->
+  <g transform="translate(128, 128)">
+    <g transform="rotate(0)">
+      <path d="M 0 -8 C -24 -26, -34 -68, -10 -86 C -4 -90, -2 -82, 0 -74 C 2 -82, 4 -90, 10 -86 C 34 -68, 24 -26, 0 -8 Z" fill="url(#sakura-petal-d)" />
+    </g>
+    <g transform="rotate(72)">
+      <path d="M 0 -8 C -24 -26, -34 -68, -10 -86 C -4 -90, -2 -82, 0 -74 C 2 -82, 4 -90, 10 -86 C 34 -68, 24 -26, 0 -8 Z" fill="url(#sakura-petal-d)" />
+    </g>
+    <g transform="rotate(144)">
+      <path d="M 0 -8 C -24 -26, -34 -68, -10 -86 C -4 -90, -2 -82, 0 -74 C 2 -82, 4 -90, 10 -86 C 34 -68, 24 -26, 0 -8 Z" fill="url(#sakura-petal-d)" />
+    </g>
+    <g transform="rotate(216)">
+      <path d="M 0 -8 C -24 -26, -34 -68, -10 -86 C -4 -90, -2 -82, 0 -74 C 2 -82, 4 -90, 10 -86 C 34 -68, 24 -26, 0 -8 Z" fill="url(#sakura-petal-d)" />
+    </g>
+    <g transform="rotate(288)">
+      <path d="M 0 -8 C -24 -26, -34 -68, -10 -86 C -4 -90, -2 -82, 0 -74 C 2 -82, 4 -90, 10 -86 C 34 -68, 24 -26, 0 -8 Z" fill="url(#sakura-petal-d)" />
+    </g>
+    <!-- Stamens & center -->
+    <circle cx="0" cy="0" r="16" fill="url(#sakura-core-d)" />
+    <circle cx="0" cy="-24" r="3.5" fill="#fde047" />
+    <circle cx="22.8" cy="-7.4" r="3.5" fill="#fde047" />
+    <circle cx="14.1" cy="19.4" r="3.5" fill="#fde047" />
+    <circle cx="-14.1" cy="19.4" r="3.5" fill="#fde047" />
+    <circle cx="-22.8" cy="-7.4" r="3.5" fill="#fde047" />
+  </g>
+</svg>
