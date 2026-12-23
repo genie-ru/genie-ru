@@ -176,7 +176,7 @@
 
     <rect x="66" y="256" width="160" height="4" rx="2" fill="url(#bar-grad-d)" />
     <text x="66" y="286" fill="#64748b" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12">
-      TypeScript • Go • Python • Java • PHP • AWS • Sakura Editor
+      TypeScript • Go • Python • Java • PHP • AWS • GCP • Sakura Editor
     </text>
 
     <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" fill="none" stroke="#fbbf24" stroke-opacity="0.24" stroke-width="1.5" />

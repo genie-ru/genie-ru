@@ -91,10 +91,32 @@
         <td><strong>Databases &amp; Infra</strong><br /><sub>データベース / クラウド・インフラ</sub></td>
         <td>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cnginx&amp;theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cnginx&amp;theme=light" />
-            <img height="48" alt="MySQL, PostgreSQL, SQLite, Redis, AWS, Nginx" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,nginx&amp;theme=dark" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cgcp%2Cnginx&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cgcp%2Cnginx&amp;theme=light" />
+            <img height="48" alt="MySQL, PostgreSQL, SQLite, Redis, AWS, GCP, Nginx" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,gcp,nginx&amp;theme=dark" />
           </picture>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>AI &amp; LLMs</strong><br /><sub>生成AI / AI 開発</sub></td>
+        <td>
+          <a href="https://claude.ai/" title="Claude">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="./assets/claude-dark.svg" />
+              <source media="(prefers-color-scheme: light)" srcset="./assets/claude-light.svg" />
+              <img height="48" alt="Claude" src="./assets/claude-dark.svg" />
+            </picture>
+          </a>
+          &nbsp;
+          <a href="https://gemini.google.com/" title="Gemini">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="./assets/gemini-dark.svg" />
+              <source media="(prefers-color-scheme: light)" srcset="./assets/gemini-light.svg" />
+              <img height="48" alt="Gemini" src="./assets/gemini-dark.svg" />
+            </picture>
+          </a>
+          <br />
+          <sub>Claude • Gemini</sub>
         </td>
       </tr>
       <tr>

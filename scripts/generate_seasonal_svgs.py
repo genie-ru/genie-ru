@@ -985,7 +985,7 @@ def render_header_svg(pal: SeasonPalette, dark: bool) -> str:
 
     <rect x="66" y="256" width="160" height="4" rx="2" fill="url(#bar-grad-{s})" />
     <text x="66" y="286" fill="{stack_col}" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12">
-      TypeScript • Go • Python • Java • PHP • AWS • Sakura Editor
+      TypeScript • Go • Python • Java • PHP • AWS • GCP • Sakura Editor
     </text>
 
     <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" fill="none" stroke="{border}" stroke-opacity="{border_op}" stroke-width="1.5" />
