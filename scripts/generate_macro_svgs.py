@@ -465,7 +465,7 @@ def render_macro_dashboard_svg(data: dict[str, SeriesData], dark: bool, is_demo:
 
     <text x="38" y="42" fill="{title_l}" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">USD/JPY (DEXJPUS) // 60-DAY REAL SERIES</text>
     <text x="38" y="68" fill="{txt_main}" font-family="'Inter','Segoe UI',sans-serif" font-size="22" font-weight="800">¥{fx.latest:.2f}</text>
-    <text x="136" y="67" fill="{cls_to_color[fx_cls]}" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700">{escape(fx_chg_str)}</text>
+    <text x="156" y="67" fill="{cls_to_color[fx_cls]}" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700">{escape(fx_chg_str)}</text>
 
     <!-- Legend -->
     <line x1="336" y1="62" x2="352" y2="62" stroke="{line_fx}" stroke-width="2.4" stroke-linecap="round" />

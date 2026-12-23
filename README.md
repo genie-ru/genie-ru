@@ -71,9 +71,9 @@
         <td><strong>Languages</strong><br /><sub>プログラミング言語</sub></td>
         <td>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,go,java,php,html,css&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,go,java,php,html,css&theme=light" />
-            <img height="48" alt="TypeScript, JavaScript, Python, Go, Java, PHP, HTML5, CSS3" src="https://skillicons.dev/icons?i=ts,js,python,go,java,php,html,css&theme=dark" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cgo%2Cjava%2Cphp%2Chtml%2Ccss&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cgo%2Cjava%2Cphp%2Chtml%2Ccss&amp;theme=light" />
+            <img height="48" alt="TypeScript, JavaScript, Python, Go, Java, PHP, HTML5, CSS3" src="https://skillicons.dev/icons?i=ts,js,python,go,java,php,html,css&amp;theme=dark" />
           </picture>
         </td>
       </tr>
@@ -81,9 +81,9 @@
         <td><strong>Frameworks &amp; Libraries</strong><br /><sub>フレームワーク / ライブラリ</sub></td>
         <td>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,angular,nodejs,fastapi,django,spring,tailwind&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,angular,nodejs,fastapi,django,spring,tailwind&theme=light" />
-            <img height="48" alt="Next.js, React, Angular, Node.js, FastAPI, Django, Spring Boot, Tailwind CSS" src="https://skillicons.dev/icons?i=nextjs,react,angular,nodejs,fastapi,django,spring,tailwind&theme=dark" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cangular%2Cnodejs%2Cfastapi%2Cdjango%2Cspring%2Ctailwind&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cangular%2Cnodejs%2Cfastapi%2Cdjango%2Cspring%2Ctailwind&amp;theme=light" />
+            <img height="48" alt="Next.js, React, Angular, Node.js, FastAPI, Django, Spring Boot, Tailwind CSS" src="https://skillicons.dev/icons?i=nextjs,react,angular,nodejs,fastapi,django,spring,tailwind&amp;theme=dark" />
           </picture>
         </td>
       </tr>
@@ -91,9 +91,9 @@
         <td><strong>Databases &amp; Infra</strong><br /><sub>データベース / クラウド・インフラ</sub></td>
         <td>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,nginx&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,nginx&theme=light" />
-            <img height="48" alt="MySQL, PostgreSQL, SQLite, Redis, AWS, Nginx" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,nginx&theme=dark" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cnginx&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Csqlite%2Credis%2Caws%2Cnginx&amp;theme=light" />
+            <img height="48" alt="MySQL, PostgreSQL, SQLite, Redis, AWS, Nginx" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,aws,nginx&amp;theme=dark" />
           </picture>
         </td>
       </tr>
@@ -101,9 +101,9 @@
         <td><strong>IDEs &amp; Editors</strong><br /><sub>エディタ / 開発環境</sub></td>
         <td>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,vim&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,idea,vim&theme=light" />
-            <img height="48" alt="VS Code, IntelliJ IDEA, Vim" src="https://skillicons.dev/icons?i=vscode,idea,vim&theme=dark" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cvim&amp;theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cvim&amp;theme=light" />
+            <img height="48" alt="VS Code, IntelliJ IDEA, Vim" src="https://skillicons.dev/icons?i=vscode,idea,vim&amp;theme=dark" />
           </picture>
           &nbsp;
           <a href="https://sakura-editor.github.io/" title="サクラエディタ (Secret Weapon 🌸)">
