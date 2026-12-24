@@ -98,16 +98,16 @@
     <!-- Row 2: S&P 500 -->
     <rect x="552" y="121" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
     <text x="566" y="139" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700">S&amp;P 500</text>
-    <text x="566" y="157" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">7,318.1</text>
-    <text x="668" y="157" fill="#fb7185" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▼ -0.42%</text>
-    <polyline points="796.0,137.3 799.9,134.0 803.9,134.9 807.8,135.9 811.7,140.7 815.7,143.2 819.6,143.8 823.5,148.7 827.4,157.4 831.4,146.6 835.3,147.8 839.2,148.4 843.2,144.6 847.1,143.1 851.0,141.1 855.0,141.2 858.9,141.1 862.8,144.7 866.8,147.1 870.7,146.0 874.6,145.9 878.6,152.9 882.5,152.3 886.4,155.0 890.3,158.0 894.3,155.3 898.2,148.0 902.1,144.5 906.1,142.9 910.0,144.0" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="566" y="157" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">7,378.4</text>
+    <text x="668" y="157" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▲ +0.82%</text>
+    <polyline points="796.0,134.0 799.9,134.9 803.9,135.9 807.8,140.7 811.7,143.2 815.7,143.8 819.6,148.7 823.5,157.4 827.4,146.6 831.4,147.8 835.3,148.4 839.2,144.6 843.2,143.1 847.1,141.1 851.0,141.2 855.0,141.1 858.9,144.7 862.8,147.1 866.8,146.0 870.7,145.9 874.6,152.9 878.6,152.3 882.5,155.0 886.4,158.0 890.3,155.3 894.3,148.0 898.2,144.5 902.1,142.9 906.1,144.0 910.0,142.0" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Row 3: US 10Y Treasury Yield -->
     <rect x="552" y="174" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
     <text x="566" y="192" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700">US 10Y YIELD</text>
     <text x="566" y="210" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">5.02%</text>
-    <text x="668" y="210" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▲ +4bp</text>
-    <polyline points="796.0,209.5 799.9,207.9 803.9,200.2 807.8,190.9 811.7,187.0 815.7,189.3 819.6,190.9 823.5,193.2 827.4,195.5 831.4,204.8 835.3,204.8 839.2,205.6 843.2,210.2 847.1,203.3 851.0,204.0 855.0,194.0 858.9,193.2 862.8,192.4 866.8,197.8 870.7,197.8 874.6,197.8 878.6,204.8 882.5,204.0 886.4,207.9 890.3,209.5 894.3,211.0 898.2,206.4 902.1,199.4 906.1,200.2 910.0,197.1" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="668" y="210" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▲ +0bp</text>
+    <polyline points="796.0,207.9 799.9,200.2 803.9,190.9 807.8,187.0 811.7,189.3 815.7,190.9 819.6,193.2 823.5,195.5 827.4,204.8 831.4,204.8 835.3,205.6 839.2,210.2 843.2,203.3 847.1,204.0 851.0,194.0 855.0,193.2 858.9,192.4 862.8,197.8 866.8,197.8 870.7,197.8 874.6,204.8 878.6,204.0 882.5,207.9 886.4,209.5 890.3,211.0 894.3,206.4 898.2,199.4 902.1,200.2 906.1,197.1 910.0,197.1" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Row 4: 10Y-2Y Yield Spread & VIX -->
     <rect x="552" y="227" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
