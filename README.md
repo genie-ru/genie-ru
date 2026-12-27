@@ -16,15 +16,12 @@
   </picture>
 </p>
 
-<!-- Social Links -->
-<!-- TODO: X のアカウントIDをご自身のものに書き換えてください（不要なら削除OK） -->
+<!-- Social Links & Profile Views -->
 <p align="center">
   <a href="https://github.com/genie-ru">
     <img src="https://img.shields.io/badge/GitHub-genie--ru-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://x.com/YOUR_X_ID">
-    <img src="https://img.shields.io/badge/X-@YOUR__X__ID-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=genie-ru&label=Profile+Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -142,97 +139,6 @@
     </tbody>
   </table>
 </div>
-
----
-
-## 🌐 Live Macro Economics &amp; Easter Eggs / リアルタイム経済ボード &amp; 遊びごころ
-
-<!-- Auto-generated daily from FRED (Federal Reserve Bank of St. Louis) by scripts/generate_macro_svgs.py -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/econ-model-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/econ-model-light.svg" />
-    <img alt="Live FRED Macroeconomic Dashboard (USD/JPY, Nikkei 225, S&amp;P 500, US 10Y, 10Y-2Y, VIX)" src="./assets/econ-model-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<details>
-  <summary>🌸 <strong>Click to inspect:</strong> なぜサクラエディタなのか？ / <em>Why Sakura Editor? (Incident Protocol)</em></summary>
-
-<br />
-
-| Scenario / 現場のピンチ | Modern IDE | 🌸 サクラエディタ |
-| :--- | :--- | :--- |
-| **Shift_JIS の巨大な謎ログを開く** | 文字化け＆拡張機能読み込み中… | **0.01秒で涼しい顔して開く** |
-| **矩形選択で一括整形する** | ショートカットをググる | **Alt + ドラッグで一瞬で制圧** |
-| **ディレクトリ横断 Grep** | インデックス作成待ち | **問答無用で爆速ヒット** |
-
-> `STATUS: STANDBY` — モダンな開発は VS Code / IntelliJ / Vim で行いつつ、修羅場ではいつでも出動可能です。
-
-</details>
-
-<details>
-  <summary>📐 <strong>Click to run:</strong> <code>./utility_function.py</code> — エンジニアの効用関数を見る</summary>
-
-<br />
-
-開発者の満足度 $U$ は、コーヒー投入量・コード品質・金曜デプロイ回数によって以下の効用関数でモデル化されます：
-
-$$U(\text{Coffee}, \text{CleanCode}, \text{FridayDeploy}) = \alpha \ln(1 + \text{Coffee}) + \beta \cdot \text{CleanCode}^{\gamma} - \lambda \cdot e^{\text{FridayDeploy}}$$
-
-- $\alpha > 0$: コーヒーの限界効用（ただし深夜3時を超えると逓減）
-- $\beta, \gamma > 0$: きれいな設計とテストが通ったときの幸福度
-- $\lambda \to \infty$: 金曜17時の本番デプロイによる不効用（原則 $\text{FridayDeploy} = 0$ を推奨）
-
-</details>
-
----
-
-## 📈 GitHub Stats &amp; Activity / 統計・アクティビティ
-
-<!-- Contribution Snake Animation (Auto-updated daily by .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/genie-ru/genie-ru/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/genie-ru/genie-ru/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/genie-ru/genie-ru/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<!-- Profile Summary Cards (Auto-updated daily by .github/workflows/profile-summary-cards.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img alt="GitHub Profile Details" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/1-repos-per-language.svg" />
-    <img alt="Repos per Language" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img alt="Most Commit Language" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
-    <img alt="GitHub Stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/4-productive-time.svg" />
-    <img alt="Productive Time (JST)" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
-  </picture>
-</p>
 
 <!-- Animated Footer Banner -->
 <p align="center">
