@@ -46,29 +46,29 @@
         <g transform="translate(0, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#38bdf8" />
           <text class="sym" x="25" y="26">USD/JPY</text>
-          <text class="val" x="112" y="26">161.67</text>
-          <text class="up" x="192" y="26">▲ +0.02%</text>
+          <text class="val" x="112" y="26">161.83</text>
+          <text class="down" x="192" y="26">▼ -0.04%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(290, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#34d399" />
           <text class="sym" x="25" y="26">NIKKEI225</text>
-          <text class="val" x="112" y="26">60,245</text>
-          <text class="down" x="192" y="26">▼ -0.61%</text>
+          <text class="val" x="112" y="26">59,947</text>
+          <text class="down" x="192" y="26">▼ -0.49%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(580, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#818cf8" />
           <text class="sym" x="25" y="26">S&amp;P 500</text>
-          <text class="val" x="112" y="26">7,378.4</text>
-          <text class="up" x="192" y="26">▲ +0.82%</text>
+          <text class="val" x="112" y="26">7,430.9</text>
+          <text class="up" x="192" y="26">▲ +0.71%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(870, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#fbbf24" />
           <text class="sym" x="25" y="26">US 10Y</text>
-          <text class="val" x="112" y="26">5.02%</text>
-          <text class="up" x="192" y="26">▲ +0bp</text>
+          <text class="val" x="112" y="26">5.04%</text>
+          <text class="up" x="192" y="26">▲ +1bp</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1160, 0)">
@@ -81,8 +81,8 @@
         <g transform="translate(1450, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#fb7185" />
           <text class="sym" x="25" y="26">VIX</text>
-          <text class="val" x="112" y="26">15.68</text>
-          <text class="down" x="192" y="26">▼ -9.63%</text>
+          <text class="val" x="112" y="26">14.82</text>
+          <text class="down" x="192" y="26">▼ -5.48%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1740, 0)">
@@ -97,29 +97,29 @@
         <g transform="translate(0, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#38bdf8" />
           <text class="sym" x="25" y="26">USD/JPY</text>
-          <text class="val" x="112" y="26">161.67</text>
-          <text class="up" x="192" y="26">▲ +0.02%</text>
+          <text class="val" x="112" y="26">161.83</text>
+          <text class="down" x="192" y="26">▼ -0.04%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(290, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#34d399" />
           <text class="sym" x="25" y="26">NIKKEI225</text>
-          <text class="val" x="112" y="26">60,245</text>
-          <text class="down" x="192" y="26">▼ -0.61%</text>
+          <text class="val" x="112" y="26">59,947</text>
+          <text class="down" x="192" y="26">▼ -0.49%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(580, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#818cf8" />
           <text class="sym" x="25" y="26">S&amp;P 500</text>
-          <text class="val" x="112" y="26">7,378.4</text>
-          <text class="up" x="192" y="26">▲ +0.82%</text>
+          <text class="val" x="112" y="26">7,430.9</text>
+          <text class="up" x="192" y="26">▲ +0.71%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(870, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#fbbf24" />
           <text class="sym" x="25" y="26">US 10Y</text>
-          <text class="val" x="112" y="26">5.02%</text>
-          <text class="up" x="192" y="26">▲ +0bp</text>
+          <text class="val" x="112" y="26">5.04%</text>
+          <text class="up" x="192" y="26">▲ +1bp</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1160, 0)">
@@ -132,8 +132,8 @@
         <g transform="translate(1450, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#fb7185" />
           <text class="sym" x="25" y="26">VIX</text>
-          <text class="val" x="112" y="26">15.68</text>
-          <text class="down" x="192" y="26">▼ -9.63%</text>
+          <text class="val" x="112" y="26">14.82</text>
+          <text class="down" x="192" y="26">▼ -5.48%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1740, 0)">
