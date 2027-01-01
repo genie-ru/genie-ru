@@ -67,8 +67,8 @@
         <g transform="translate(870, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#d97706" />
           <text class="sym" x="25" y="26">US 10Y</text>
-          <text class="val" x="112" y="26">5.07%</text>
-          <text class="up" x="192" y="26">▲ +3bp</text>
+          <text class="val" x="112" y="26">5.06%</text>
+          <text class="down" x="192" y="26">▼ -1bp</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1160, 0)">
@@ -81,8 +81,8 @@
         <g transform="translate(1450, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#e11d48" />
           <text class="sym" x="25" y="26">VIX</text>
-          <text class="val" x="112" y="26">15.55</text>
-          <text class="up" x="192" y="26">▲ +0.78%</text>
+          <text class="val" x="112" y="26">16.82</text>
+          <text class="up" x="192" y="26">▲ +8.17%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1740, 0)">
@@ -118,8 +118,8 @@
         <g transform="translate(870, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#d97706" />
           <text class="sym" x="25" y="26">US 10Y</text>
-          <text class="val" x="112" y="26">5.07%</text>
-          <text class="up" x="192" y="26">▲ +3bp</text>
+          <text class="val" x="112" y="26">5.06%</text>
+          <text class="down" x="192" y="26">▼ -1bp</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1160, 0)">
@@ -132,8 +132,8 @@
         <g transform="translate(1450, 0)">
           <circle cx="14" cy="22" r="3.5" fill="#e11d48" />
           <text class="sym" x="25" y="26">VIX</text>
-          <text class="val" x="112" y="26">15.55</text>
-          <text class="up" x="192" y="26">▲ +0.78%</text>
+          <text class="val" x="112" y="26">16.82</text>
+          <text class="up" x="192" y="26">▲ +8.17%</text>
           <line class="sep" x1="278" y1="12" x2="278" y2="32" />
         </g>
         <g transform="translate(1740, 0)">

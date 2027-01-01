@@ -86,7 +86,7 @@
     <!-- Right Panel: Real Macro Indicators + 30D Sparklines -->
     <rect x="534" y="18" width="406" height="270" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.1" />
     <text x="554" y="42" fill="#c4b5fd" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">MACRO SNAPSHOT // 30D SPARKLINES</text>
-    <text x="920" y="42" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10">2026-12-30</text>
+    <text x="920" y="42" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10">2026-12-31</text>
 
     <!-- Row 1: Nikkei 225 -->
     <rect x="552" y="68" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
@@ -105,20 +105,20 @@
     <!-- Row 3: US 10Y Treasury Yield -->
     <rect x="552" y="174" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
     <text x="566" y="192" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700">US 10Y YIELD</text>
-    <text x="566" y="210" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">5.07%</text>
-    <text x="668" y="210" fill="#34d399" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▲ +3bp</text>
-    <polyline points="796.0,187.0 799.9,188.7 803.9,191.3 807.8,193.9 811.7,204.1 815.7,204.1 819.6,205.0 823.5,210.1 827.4,202.4 831.4,203.3 835.3,192.1 839.2,191.3 843.2,190.4 847.1,196.4 851.0,196.4 855.0,196.4 858.9,204.1 862.8,203.3 866.8,207.6 870.7,209.3 874.6,211.0 878.6,205.9 882.5,198.1 886.4,199.0 890.3,195.6 894.3,195.6 898.2,194.7 902.1,193.9 906.1,193.9 910.0,191.3" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="566" y="210" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="14" font-weight="700">5.06%</text>
+    <text x="668" y="210" fill="#fb7185" font-family="'JetBrains Mono',monospace" font-size="11" font-weight="700">▼ -1bp</text>
+    <polyline points="796.0,187.0 799.9,189.8 803.9,192.5 807.8,203.6 811.7,203.6 815.7,204.5 819.6,210.1 823.5,201.8 827.4,202.7 831.4,190.7 835.3,189.8 839.2,188.8 843.2,195.3 847.1,195.3 851.0,195.3 855.0,203.6 858.9,202.7 862.8,207.3 866.8,209.2 870.7,211.0 874.6,205.5 878.6,197.2 882.5,198.1 886.4,194.4 890.3,194.4 894.3,193.5 898.2,192.5 902.1,192.5 906.1,189.8 910.0,190.7" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Row 4: 10Y-2Y Yield Spread & VIX -->
     <rect x="552" y="227" width="370" height="46" rx="10" fill="#131d35" stroke="#1e293b" stroke-width="1" />
     <text x="566" y="245" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="700">10Y-2Y / VIX</text>
     <text x="566" y="263" fill="#f8fafc" font-family="'JetBrains Mono',monospace" font-size="13.5" font-weight="700">+0.23% <tspan fill="#34d399" font-size="10.5">NORMAL</tspan></text>
-    <text x="716" y="263" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="11">VIX <tspan fill="#f8fafc" font-weight="700">15.6</tspan></text>
-    <polyline points="796.0,251.9 799.9,252.9 803.9,248.5 807.8,240.0 811.7,250.6 815.7,250.9 819.6,248.7 823.5,250.4 827.4,253.8 831.4,256.0 835.3,259.1 839.2,260.1 843.2,259.9 847.1,256.2 851.0,254.4 855.0,256.0 858.9,257.3 862.8,251.0 866.8,254.4 870.7,252.8 874.6,251.9 878.6,253.8 882.5,257.7 886.4,261.1 890.3,261.5 894.3,261.1 898.2,263.0 902.1,264.0 906.1,263.3 910.0,263.2" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="716" y="263" fill="#94a3b8" font-family="'JetBrains Mono',monospace" font-size="11">VIX <tspan fill="#f8fafc" font-weight="700">16.8</tspan></text>
+    <polyline points="796.0,252.9 799.9,248.5 803.9,240.0 807.8,250.6 811.7,250.9 815.7,248.7 819.6,250.4 823.5,253.8 827.4,256.0 831.4,259.1 835.3,260.1 839.2,259.9 843.2,256.2 847.1,254.4 851.0,256.0 855.0,257.3 858.9,251.0 862.8,254.4 866.8,252.8 870.7,251.9 874.6,253.8 878.6,257.7 882.5,261.1 886.4,261.5 890.3,261.1 894.3,263.0 898.2,264.0 902.1,263.3 906.1,263.2 910.0,261.7" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Bottom Attribution Bar -->
     <text x="24" y="308" fill="#94a3b8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">
-      Source: FRED (St. Louis Fed) • Latest obs: 2026-12-30 • Updated daily via GitHub Actions
+      Source: FRED (St. Louis Fed) • Latest obs: 2026-12-31 • Updated daily via GitHub Actions
     </text>
     <text x="936" y="308" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5">
       // "All models are wrong, but some ship to prod."
